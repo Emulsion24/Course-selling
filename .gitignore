@@ -1,0 +1,31 @@
+--- Dependencies ---
+
+Ignore all node_modules folders in the entire project
+
+node_modules/
+
+--- Build / Output Folders ---
+
+Ignore build outputs from Next.js (frontend)
+
+frontend/.next/
+frontend/out/
+
+Ignore standard build/dist folders (frontend or backend)
+
+build/
+dist/
+
+--- Environment Variables ---
+
+Ignore all .env files. Never commit secrets!
+
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/.env.local
